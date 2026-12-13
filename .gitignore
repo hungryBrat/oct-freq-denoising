@@ -1,0 +1,12 @@
+.venv/
+data
+__pycache__/
+*.npz
+demo/runs/
+*.aux
+*.log
+!outputs/*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.toc

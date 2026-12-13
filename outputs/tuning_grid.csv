@@ -1,0 +1,59 @@
+method,d0,val_psnr,scale,h_mult,sigma,domain,w,k
+Gaussian LPF,5.0,24.677,,,,,,
+Gaussian LPF,8.0,25.467,,,,,,
+Gaussian LPF,12.0,25.897,,,,,,
+Gaussian LPF,16.0,26.1,,,,,,
+Gaussian LPF,20.0,26.219,,,,,,
+Gaussian LPF,30.0,26.345,,,,,,
+Gaussian LPF,40.0,26.293,,,,,,
+Gaussian LPF,60.0,25.826,,,,,,
+Butterworth LPF,5.0,24.321,,,,,,
+Butterworth LPF,8.0,25.262,,,,,,
+Butterworth LPF,12.0,25.779,,,,,,
+Butterworth LPF,16.0,25.988,,,,,,
+Butterworth LPF,20.0,26.106,,,,,,
+Butterworth LPF,30.0,26.249,,,,,,
+Butterworth LPF,40.0,26.254,,,,,,
+Butterworth LPF,60.0,25.97,,,,,,
+Wavelet BayesShrink,,25.324,1.0,,,,,
+Wavelet BayesShrink,,25.885,2.0,,,,,
+Wavelet BayesShrink,,25.5,3.0,,,,,
+Wavelet BayesShrink,,25.5,4.0,,,,,
+Wavelet BayesShrink,,25.5,6.0,,,,,
+NLM,,26.544,,0.8,,,,
+NLM,,26.556,,1.0,,,,
+NLM,,26.451,,1.3,,,,
+NLM,,26.308,,1.6,,,,
+NLM,,26.127,,2.0,,,,
+NLM,,25.954,,2.5,,,,
+NLM,,25.834,,3.0,,,,
+BM3D,,22.264,,,0.08,raw,,
+BM3D,,26.47,,,0.12,raw,,
+BM3D,,26.742,,,0.16,raw,,
+BM3D,,26.718,,,0.2,raw,,
+BM3D,,26.709,,,0.25,raw,,
+BM3D,,19.821,,,0.08,log,,
+BM3D,,21.012,,,0.12,log,,
+BM3D,,21.956,,,0.16,log,,
+BM3D,,22.456,,,0.2,log,,
+BM3D,,22.52,,,0.25,log,,
+FDFF-classic,,26.742,,,,,0.0,0.0
+FDFF-classic,,26.723,,,,,0.0,0.5
+FDFF-classic,,26.663,,,,,0.0,1.0
+FDFF-classic,,26.559,,,,,0.0,2.0
+FDFF-classic,,26.75,,,,,0.25,0.0
+FDFF-classic,,26.703,,,,,0.25,0.5
+FDFF-classic,,26.631,,,,,0.25,1.0
+FDFF-classic,,26.522,,,,,0.25,2.0
+FDFF-classic,,26.729,,,,,0.5,0.0
+FDFF-classic,,26.669,,,,,0.5,0.5
+FDFF-classic,,26.593,,,,,0.5,1.0
+FDFF-classic,,26.487,,,,,0.5,2.0
+FDFF-classic,,26.679,,,,,0.75,0.0
+FDFF-classic,,26.625,,,,,0.75,0.5
+FDFF-classic,,26.549,,,,,0.75,1.0
+FDFF-classic,,26.457,,,,,0.75,2.0
+FDFF-classic,,26.603,,,,,1.0,0.0
+FDFF-classic,,26.576,,,,,1.0,0.5
+FDFF-classic,,26.505,,,,,1.0,1.0
+FDFF-classic,,26.434,,,,,1.0,2.0

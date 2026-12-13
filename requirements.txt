@@ -1,0 +1,9 @@
+torch>=2.4
+gradio==6.33.0
+numpy
+scipy
+scikit-image
+PyWavelets
+bm3d
+matplotlib
+pandas

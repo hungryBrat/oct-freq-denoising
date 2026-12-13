@@ -1,0 +1,7 @@
+comparison,mean_diff_dB,wins,n,p_two_sided
+C: +FreqSkip+FFTGate vs A: U-Net,-0.8579047378244665,1,6,0.15625
+C: +FreqSkip+FFTGate vs BM3D,-0.9584075458457318,3,6,0.4375
+B: +FreqSkip vs A: U-Net,-0.18402230915355192,3,6,0.6875
+C: +FreqSkip+FFTGate vs B: +FreqSkip,-0.6738824286709146,1,6,0.4375
+FDFF-classic vs BM3D,0.0548308597603242,6,6,0.03125
+A: U-Net vs BM3D,-0.10050280802126525,4,6,0.5625

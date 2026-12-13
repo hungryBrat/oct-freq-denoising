@@ -1,0 +1,7 @@
+tuned Gaussian LPF: {'d0': 30} -> 26.35 dB
+tuned Butterworth LPF: {'d0': 40} -> 26.25 dB
+tuned Wavelet BayesShrink: {'scale': 2.0} -> 25.88 dB
+tuned NLM: {'h_mult': 1.0} -> 26.56 dB
+tuned BM3D: {'sigma': 0.16, 'domain': 'raw'} -> 26.74 dB
+tuned FDFF-classic: w=0.25 k=0.0 -> 26.75 dB
+classical done

@@ -1,0 +1,8 @@
+method,d0,scale,h_mult,sigma,domain,amount,w,k
+Gaussian LPF,30.0,,,,,,,
+Butterworth LPF,40.0,,,,,,,
+Wavelet BayesShrink,,2.0,,,,,,
+NLM,,,1.0,,,,,
+BM3D,,,,0.16,raw,,,
+Unsharp mask,,,,,,1.0,,
+FDFF-classic,,,,,,,0.25,0.0
