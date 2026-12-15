@@ -5,6 +5,8 @@ three small U-Nets (A plain, B +FreqSkip, C +FreqSkip+FFT gate) against a classi
 (Gaussian/Butterworth LPF, wavelet BayesShrink, NLM, BM3D, wavelet fusion) on real Duke-2013 SD-OCT scans.
 EEE F435 Digital Image Processing, BITS Pilani, 2026. Report: [2024A8PS1301P.pdf](2024A8PS1301P.pdf).
 
+**Live demo:** https://hungrybrat--oct-freq-denoising-web.us-east.modal.run (sleeps when idle; the first load takes about 30 s)
+
 ## Run the demo locally
 
 ```bash
@@ -15,6 +17,7 @@ python demo/app.py          # http://127.0.0.1:7860
 Tabs: frequency lab (live LPF/HPF/high-boost), method shootout (any method on a bundled scan or your upload),
 inside the network (FreqSkip bands, learned FFT gate), stress test (gain/offset/noise). Runs on CPU; uses the
 trained checkpoints in `outputs/` and the scans in `samples/`.
+The hosted copy is deployed with `modal deploy deploy_modal.py`.
 
 ## Reproduce the results
 
