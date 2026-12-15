@@ -5,8 +5,6 @@ three small U-Nets (A plain, B +FreqSkip, C +FreqSkip+FFT gate) against a classi
 (Gaussian/Butterworth LPF, wavelet BayesShrink, NLM, BM3D, wavelet fusion) on real Duke-2013 SD-OCT scans.
 EEE F435 Digital Image Processing, BITS Pilani, 2026. Report: [2024A8PS1301P.pdf](2024A8PS1301P.pdf).
 
-**Live demo:** SPACE_URL
-
 ## Run the demo locally
 
 ```bash
